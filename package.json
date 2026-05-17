@@ -1,5 +1,5 @@
 {
-  "name": "dxh-layer2json",
+  "name": "munna-layer2json",
   "version": "1.0.1",
   "description": "DxH - Layer2JSON is a Figma plugin by DxH that exports design layers (text, images, shapes) to structured JSON format. Perfect for developers looking to integrate Figma designs into apps or workflows, it supports nested layers and exports essential design properties like size, position, and styles.",
   "main": "code.js",
@@ -13,7 +13,7 @@
   "license": "MIT",
   "devDependencies": {
     "@figma/eslint-plugin-figma-plugins": "*",
-    "@figma/plugin-typings": "*",
+    "@figma/plugin-typings": "^1.117.0",
     "@typescript-eslint/eslint-plugin": "^6.12.0",
     "@typescript-eslint/parser": "^6.12.0",
     "eslint": "^8.54.0",

@@ -1,15 +1,13 @@
 {
-  "name": "DxH - Layer2JSON",
-  "id": "1430267059751338495",
+  "name": "Munna - Layer2JSON",
+  "id": "1557078543330494301",
   "api": "1.0.0",
   "main": "code.js",
   "ui": "ui.html",
   "capabilities": [],
   "enableProposedApi": false,
   "documentAccess": "dynamic-page",
-  "editorType": [
-    "figma"
-  ],
+  "editorType": ["figma"],
   "networkAccess": {
     "allowedDomains": ["*"],
     "reasoning": "The plugin requires internet access to upload JSON data and images to endpoints specified by the user.",
